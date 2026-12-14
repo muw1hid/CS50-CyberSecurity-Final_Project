@@ -11,18 +11,18 @@
 ## Video Chapters (Slide-by-Slide)
 
 * `00:00` — **Slide 1 (Title):** Introduces presenter (`Solyman`, `muw1hid`), date, and CS50 Cybersecurity final project.
-* `[MM:SS]` — **Slide 2 (Architecture):** Explains Expressway remote access without VPN and Edge (DMZ) vs. Core (LAN) across firewalls.
-* `[MM:SS]` — **Slide 3 (Timeline):** Covers key dates—Oct 21 (patch/disclosure), Nov 5 (public GitHub PoC), and Nov 18 (first in-the-wild attack).
-* `[MM:SS]` — **Slide 4 (Overview):** Highlights `CVE-2026-76466` (CVSS 9.8 critical), `CWE-798`, TLS/auth gaps, and unauthenticated root RCE.
-* `[MM:SS]` — **Slide 5 (Digital Chain):** Outlines the analytical chain from definitions and causes to forensics, impact, and mitigations.
-* `[MM:SS]` — **Slide 6 (RCE & Chain):** Defines RCE and summarizes the WOMBAT intrusion chain (CS50 Week 3 tie-in).
-* `[MM:SS]` — **Slide 7 (Causes & Vulns):** Covers `CWE-798` (`wombat` cookie), weak client TLS checks on `TCP/4371–4372`, exposure, and unpatched releases (`X15.5.3`, `X14` or earlier).
-* `[MM:SS]` — **Slide 8 (Attack Flow):** Shows `TCP/4371–4372`, `wombat@127.0.0.1`, root RPC, and Edge-to-Core lateral movement.
-* `[MM:SS]` — **Slide 9 (Damages):** Details `/mnt/harddisk` Python scripts (`{0-9}{4}[a-zA-Z]?/*.py`) targeting SMB, SQL Server, WinRM, and GitLab.
-* `[MM:SS]` — **Slide 10 (Forensics):** Covers NetFlow/firewall (`TCP/4371–4372`, `18.130.47[.]116`, `66.179.31[.]32`), `erlang.log`, and `/mnt/harddisk` artifacts.
-* `[MM:SS]` — **Slide 11 (Mitigations):** Lists host isolation, credential rotation, blocking pivot paths/IPs, `TCP/4371–4372` hardening, patching, and node rebuilds.
-* `[MM:SS]` — **Slide 12 (Advice):** Covers access/privilege audits, DMZ/LAN/server segmentation, patching (`X15.5.20+` / migrating off `X14`), and zero-trust vigilance.
-* `[MM:SS]` — **Slide 13 (Sources):** Wraps up with references (Cisco advisory, MITRE/NVD, The Hacker News, CS50).
+* `00:48` — **Slide 2 (Architecture):** Explains Expressway remote access without VPN and Edge (DMZ) vs. Core (LAN) across firewalls.
+* `01:48` — **Slide 3 (Timeline):** Covers key dates—Oct 21 (patch/disclosure), Nov 5 (public GitHub PoC), and Nov 18 (first in-the-wild attack).
+* `02:48` — **Slide 4 (Overview):** Highlights `CVE-2026-76466` (CVSS 9.8 critical), `CWE-798`, TLS/auth gaps, and unauthenticated root RCE.
+* `04:00` — **Slide 5 (Digital Chain):** Outlines the analytical chain from definitions and causes to forensics, impact, and mitigations.
+* `04:53` — **Slide 6 (RCE & Chain):** Defines RCE and summarizes the WOMBAT intrusion chain (CS50 Week 3 tie-in).
+* `06:03` — **Slide 7 (Causes & Vulns):** Covers `CWE-798` (`wombat` cookie), weak client TLS checks on `TCP/4371–4372`, exposure, and unpatched releases (`X15.5.3`, `X14` or earlier).
+* `07:16` — **Slide 8 (Attack Flow):** Shows `TCP/4371–4372`, `wombat@127.0.0.1`, root RPC, and Edge-to-Core lateral movement.
+* `08:16` — **Slide 9 (Damages):** Details `/mnt/harddisk` Python scripts (`{0-9}{4}[a-zA-Z]?/*.py`) targeting SMB, SQL Server, WinRM, and GitLab.
+* `09:30` — **Slide 10 (Forensics):** Covers NetFlow/firewall (`TCP/4371–4372`, `18.130.47[.]116`, `66.179.31[.]32`), `erlang.log`, and `/mnt/harddisk` artifacts.
+* `10:45` — **Slide 11 (Mitigations):** Lists host isolation, credential rotation, blocking pivot paths/IPs, `TCP/4371–4372` hardening, patching, and node rebuilds.
+* `12:03` — **Slide 12 (Advice):** Covers access/privilege audits, DMZ/LAN/server segmentation, patching (`X15.5.20+` / migrating off `X14`), and zero-trust vigilance.
+* `13:16` — **Slide 13 (Sources):** Wraps up with references (Cisco advisory, MITRE/NVD, The Hacker News, CS50).
 
 ---
 
