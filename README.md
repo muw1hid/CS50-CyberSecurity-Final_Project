@@ -4,7 +4,7 @@
 
 [![Watch the presentation walkthrough](https://img.youtube.com/vi/zPJGNMovMsY/hqdefault.jpg)](https://youtu.be/zPJGNMovMsY)
 
-[▶ Watch the full presentation on YouTube](https://youtu.be/[YOUR_VIDEO_ID])
+[▶ Watch the full presentation on YouTube](https://youtu.be/zPJGNMovMsY)
 
 ---
 
