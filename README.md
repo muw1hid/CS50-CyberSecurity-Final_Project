@@ -2,7 +2,7 @@
 
 > **CS50 Cybersecurity Final Project** by **Solyman** (`muw1hid`) — Technical analysis of the WOMBAT intrusion chain against clustered Cisco Expressway deployments (`CVE-2026-76466`), forensic investigation, and network segmentation.
 
-[![Watch the presentation walkthrough](https://img.youtube.com/vi/[YOUR_VIDEO_ID]/hqdefault.jpg)](https://youtu.be/[YOUR_VIDEO_ID])
+[![Watch the presentation walkthrough](https://img.youtube.com/vi/zPJGNMovMsY/hqdefault.jpg)](https://youtu.be/zPJGNMovMsY)
 
 [▶ Watch the full presentation on YouTube](https://youtu.be/[YOUR_VIDEO_ID])
 
